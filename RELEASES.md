@@ -1,6 +1,6 @@
 # CEOS Research Publication Releases
 
-This file records formal publication releases of the CEOS research corpus.
+This file records publication and archival milestones across the three-paper research portfolio.
 
 ## CEOS-RP-001 v1.0 — Initial Technical Research Preprint
 
@@ -40,3 +40,12 @@ This release records a technical research preprint. It does not imply peer revie
 - Zenodo record: https://zenodo.org/records/22991325
 
 The version DOI identifies the exact v1.0 archival publication. The concept DOI represents the evolving Zenodo record across versions.
+
+
+## CC-RP-001 v0.5 — Zenodo publication
+
+Published October 30, 2026: https://doi.org/10.5281/zenodo.23823408. Metadata-only repository record; full manuscript archival deferred.
+
+## ARG-RP-001 v1.0-rc2 — GitHub archival
+
+Archived December 24, 2026 at commit 02e53c42227d56b7290a5d00a3fcd8db3bf483c1. PDF and Markdown checksummed. Zenodo deposit, DOI and tagged release pending. Not peer reviewed.

@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use or discuss this research corpus, please cite the relevant CEOS paper and exact version."
+message: "If you use or discuss this research corpus, please cite the relevant paper and exact version."
 title: "CEOS Research Papers"
 type: collection
 authors:
@@ -19,19 +19,32 @@ keywords:
   - provenance
   - transactional engineering
   - CEOS
-license: "proprietary"
-preferred-citation:
-  type: report
-  title: "CEOS Infrastructure as a Governed Transactional Assurance Substrate for Autonomous Software Engineering"
-  subtitle: "Formal Systems Architecture, Security Model, and Falsifiable Research Program"
-  authors:
-    - family-names: "Serrano"
-      given-names: "Christian"
-      orcid: "https://orcid.org/0009-0009-8778-5800"
-  institution:
-    name: "Caivra Tech LLC"
-  year: 2026
-  month: 9
-  doi: "10.5281/zenodo.22991325"
-  repository-code: "https://github.com/caivra-tech/CEOS-Research-Papers"
-  notes: "CEOS-RP-001; Technical Research Preprint; Version 1.0. Zenodo concept DOI for all versions: 10.5281/zenodo.22991324."
+  - AI relationship governance
+  - multi-agent systems
+  - authority-bound execution
+
+references:
+  - type: report
+    title: "CEOS Infrastructure as a Governed Transactional Assurance Substrate for Autonomous Software Engineering"
+    authors:
+      - family-names: Serrano
+        given-names: Christian
+    year: 2026
+    version: "1.0"
+    doi: "10.5281/zenodo.22991325"
+  - type: report
+    title: "Authority-Bound Execution for Agentic Systems: A Formal Architecture for Provenance-Validated Admission, Revocation Fencing, and Recoverable Effects"
+    authors:
+      - family-names: Serrano
+        given-names: Christian
+    year: 2026
+    version: "0.5"
+    doi: "10.5281/zenodo.23823408"
+  - type: report
+    title: "AI Relationship Governance: Governing Collective Autonomy in Multi-Agent and Swarm Systems"
+    authors:
+      - family-names: Serrano
+        given-names: Christian
+    year: 2026
+    version: "1.0-rc2"
+    url: "https://github.com/caivra-tech/CEOS-Research-Papers/tree/02e53c42227d56b7290a5d00a3fcd8db3bf483c1/papers/ARG-RP-001"

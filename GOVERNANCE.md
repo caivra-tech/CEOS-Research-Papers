@@ -2,7 +2,7 @@
 
 ## Scope
 
-This repository governs CEOS public research publications and supporting research artifacts. It does **not** govern CEOS runtime authority, deployment, releases, infrastructure mutation, or canonical implementation state.
+This repository governs public research publications across CEOS, authority-bound execution and AI relationship governance and supporting research artifacts. It does **not** govern CEOS runtime authority, deployment, releases, infrastructure mutation, or canonical implementation state.
 
 ## Semantic boundary
 
@@ -13,7 +13,7 @@ This repository governs CEOS public research publications and supporting researc
 
 ## Publication identifiers
 
-Papers use stable identifiers of the form **CEOS-RP-NNN**.
+Papers retain stable research-program identifiers: **CEOS-RP-001**, **CC-RP-001**, and **ARG-RP-001**. Portfolio sequence numbers 001–003 are distinct from research identifiers.
 
 ## Versioning
 

@@ -15,7 +15,7 @@ This policy defines the minimum epistemic and publication standards for research
 7. **Falsification over confirmation.** Important claims should be accompanied by a plausible condition under which they would be considered false or weakened.
 8. **Exact versions matter.** Repository observations should identify the repository, branch or release where appropriate, and exact revision when material.
 9. **No silent historical rewriting.** Material corrections to released research should be recorded through a new version, erratum, or correction notice.
-10. **External precedent must be acknowledged.** CEOS should not claim primitive novelty for established concepts such as least privilege, complete mediation, leases, provenance, policy engines, sagas, or causal ordering.
+10. **External precedent must be acknowledged.** No paper in this portfolio should claim primitive novelty for established concepts such as least privilege, complete mediation, leases, provenance, policy engines, sagas, or causal ordering.
 
 ## Epistemic classes
 

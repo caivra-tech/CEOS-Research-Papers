@@ -1,16 +1,16 @@
 # CEOS Research Papers
 
-**Formal research, systems theory, experiments, and technical publications for the Caivra Engineering Operating System (CEOS).**
+**Public research portfolio of Caivra Tech LLC covering CEOS, authority-bound execution, and AI relationship governance.**
 
 CEOS is a research and engineering program investigating how autonomous software-engineering systems can operate inside deterministic authority, exact-state, capability, validation, evidence, recovery, and canonicalization boundaries.
 
-This repository is the **public research-publication corpus** for CEOS. It is intentionally separate from the CEOS implementation repositories: publication artifacts live here; implementation authority and runtime state do not.
+This repository is the **public research-publication corpus** for these three research programs. It is intentionally separate from the CEOS implementation repositories: publication artifacts live here; implementation authority and runtime state do not.
 
 > **Research-status rule:** publication in this repository does not imply peer review, production deployment, runtime authorization, formal proof, or empirical confirmation unless the individual paper explicitly provides evidence for that claim.
 
 ## Research program
 
-The CEOS research program studies a central systems question:
+The portfolio originated in CEOS research and studies a central systems question:
 
 > **How can probabilistic machine intelligence participate in consequential software engineering without becoming sovereign over the state it is permitted to change?**
 
@@ -20,31 +20,25 @@ Primary research areas include deterministic authority; bounded capability; exac
 
 ## Publications
 
-| ID | Publication | Status | Date |
-|---|---|---|---|
-| **CEOS-RP-001** | **CEOS Infrastructure as a Governed Transactional Assurance Substrate for Autonomous Software Engineering** | Technical Research Preprint | 2026-09-26 |
+All three papers are distinct works by Christian Serrano, Caivra Tech LLC. None is represented as peer reviewed.
 
-### CEOS-RP-001
+| Paper | Research ID and title | Version | Date | Archival status |
+|---|---|---|---|---|
+| 001 | [CEOS-RP-001 — CEOS Infrastructure as a Governed Transactional Assurance Substrate for Autonomous Software Engineering](papers/CEOS-RP-001/README.md) | v1.0 | 2026-09-26 | PDF and source here; [Zenodo DOI](https://doi.org/10.5281/zenodo.22991325) |
+| 002 | [CC-RP-001 — Authority-Bound Execution for Agentic Systems: A Formal Architecture for Provenance-Validated Admission, Revocation Fencing, and Recoverable Effects](papers/CC-RP-001/README.md) | v0.5 | 2026-10-30 | Metadata here; [Zenodo DOI](https://doi.org/10.5281/zenodo.23823408); local manuscript archival deferred |
+| 003 | [ARG-RP-001 — AI Relationship Governance: Governing Collective Autonomy in Multi-Agent and Swarm Systems](papers/ARG-RP-001/README.md) | v1.0-rc2 | 2026-12-24 | PDF and Markdown here; Zenodo deposit and DOI pending |
 
-**Subtitle:** *Formal Systems Architecture, Security Model, and Falsifiable Research Program*
+### Paper 001 — CEOS Infrastructure
 
-Paper 001 presents the current CEOS Infrastructure research model: its sixteen-layer Trust Architecture, deterministic authority semantics, capability leases, exact-state freshness, transactional execution lifecycle, evidence model, recovery semantics, governed reasoning plane, candidate formal invariants, and an adversarial research program for testing CEOS against a correctly configured incumbent composite stack.
+Formal systems architecture, security model and falsifiable research program covering governed transactional software engineering, authority, evidence and recovery.
 
-See **papers/CEOS-RP-001/** for publication metadata and supporting documentation.
+### Paper 002 — Authority-Bound Execution
 
-## Additional research publication
+Theoretical research on provenance-validated admission, revocation fencing and recoverable effects. No completed model checking, controlled benchmarks or production validation is claimed.
 
-**ARG-RP-001 — [AI Relationship Governance: Governing Collective Autonomy in Multi-Agent and Swarm Systems](papers/ARG-RP-001/README.md)**
+### Paper 003 — AI Relationship Governance
 
-Christian Serrano · Caivra Tech LLC · Conceptual research preprint · v1.0-rc2 · December 24, 2026. Manuscript PDF and editable source archived; Zenodo DOI pending. Not peer reviewed.
-
-## Related CaivraCore research (separate publication)
-
-**CC-RP-001 — Authority-Bound Execution for Agentic Systems: A Formal Architecture for Provenance-Validated Admission, Revocation Fencing, and Recoverable Effects**  
-Christian Serrano · Caivra Tech LLC · Technical research preprint · v0.5 · October 30, 2026  
-[Read the archival paper on Zenodo](https://doi.org/10.5281/zenodo.23823408) · [Author ORCID](https://orcid.org/0009-0009-8778-5800)
-
-This is a distinct CaivraCore-related theoretical research publication, **not a new CEOS-RP-001 version or CEOS implementation release**. The manuscript proposes authority-bound admission, provenance applicability, effect-time fencing and outcome reconciliation; it does **not** report completed model checking, controlled benchmarks, independent peer review or production validation. Its Zenodo manuscript is licensed under CC BY 4.0; this link does not change the separate rights status of this repository's research corpus.
+Conceptual architecture for evidence-aware oversight of operational relationships and collective authorization in multi-agent and swarm systems. Incremental governance value remains a research question, not an established empirical result.
 
 ## Epistemic classification
 
@@ -59,11 +53,11 @@ This distinction is mandatory because **implemented capability is not deployment
 
 ## Repository structure
 
-The corpus contains repository-level citation, governance, research-integrity, security, contribution, and rights documents plus a dedicated directory for each numbered paper. Future experiments, benchmark corpora, formal specifications, and supplementary artifacts may be added as the research program matures.
+The corpus contains repository-level citation, governance, research-integrity, security, contribution, and rights documents plus a dedicated directory for each numbered paper, including metadata-only records where manuscript archival is pending. Future experiments, benchmark corpora, formal specifications, and supplementary artifacts may be added as the research program matures.
 
 ## Citation
 
-Repository-level citation metadata is provided in **CITATION.cff**. Each paper carries publication-specific metadata. A DOI will be added when a version is deposited with an archival research repository such as Zenodo. Until a DOI exists, cite the exact repository release/tag and paper identifier rather than an unversioned branch.
+Repository-level citation metadata is provided in **CITATION.cff**. Each paper carries publication-specific metadata. Use the exact-version DOI for papers 001 and 002. For paper 003, cite its identifier, version and immutable Git commit until a DOI is assigned.
 
 ## Research integrity
 

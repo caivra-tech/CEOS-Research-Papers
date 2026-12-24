@@ -1,6 +1,6 @@
 # Contributing to CEOS Research Papers
 
-CEOS research contributions should improve correctness, falsifiability, reproducibility, clarity, or evidentiary quality.
+Research contributions across all three papers should improve correctness, falsifiability, reproducibility, clarity, or evidentiary quality.
 
 ## Suitable contributions
 

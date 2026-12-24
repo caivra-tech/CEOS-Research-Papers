@@ -32,6 +32,12 @@ Paper 001 presents the current CEOS Infrastructure research model: its sixteen-l
 
 See **papers/CEOS-RP-001/** for publication metadata and supporting documentation.
 
+## Additional research publication
+
+**ARG-RP-001 — [AI Relationship Governance: Governing Collective Autonomy in Multi-Agent and Swarm Systems](papers/ARG-RP-001/README.md)**
+
+Christian Serrano · Caivra Tech LLC · Conceptual research preprint · v1.0-rc2 · December 24, 2026. Manuscript PDF and editable source archived; Zenodo DOI pending. Not peer reviewed.
+
 ## Related CaivraCore research (separate publication)
 
 **CC-RP-001 — Authority-Bound Execution for Agentic Systems: A Formal Architecture for Provenance-Validated Admission, Revocation Fencing, and Recoverable Effects**  

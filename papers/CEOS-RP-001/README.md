@@ -62,7 +62,7 @@ The DOI-bearing archival PDF is the authoritative scholarly artifact for v1.0. R
 - **REPRODUCIBILITY.md** — reproducibility and replication requirements
 - **SHA256SUMS** — repository publication-artifact checksums
 - **ZENODO_ARCHIVE.md** — DOI and archival-artifact integrity record
-- publication PDF and editable source — repository-held publication/source artifacts
+- [Publication PDF](CEOS_Infrastructure_Scientific_Research_Paper_2026.pdf) and [editable DOCX](CEOS_Infrastructure_Scientific_Research_Paper_2026.docx) — repository-held publication/source artifacts
 
 ## Recommended citation
 

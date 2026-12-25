@@ -44,8 +44,8 @@ The version DOI identifies the exact v1.0 archival publication. The concept DOI 
 
 ## CC-RP-001 v0.5 — Zenodo publication
 
-Published October 30, 2026: https://doi.org/10.5281/zenodo.23823408. Metadata-only repository record; full manuscript archival deferred.
+Published October 30, 2026: https://doi.org/10.5281/zenodo.23823408. Exact DOI-associated PDF archived in the repository on 2026-12-25; see [integrity record](papers/CC-RP-001/ZENODO_ARCHIVE.md). Editable source remains unavailable in the deposit.
 
 ## ARG-RP-001 v1.0-rc2 — GitHub archival
 
-Archived December 24, 2026 at commit 02e53c42227d56b7290a5d00a3fcd8db3bf483c1. PDF and Markdown checksummed. Zenodo deposit, DOI and tagged release pending. Not peer reviewed.
+Archived December 24, 2026 at commit 02e53c42227d56b7290a5d00a3fcd8db3bf483c1. PDF and Markdown checksummed. Zenodo publication on 2026-12-24: https://doi.org/10.5281/zenodo.25611983. PDF equivalence verified on 2026-12-25; see [integrity record](papers/ARG-RP-001/ZENODO_ARCHIVE.md). GitHub tagged release pending. Not peer reviewed.

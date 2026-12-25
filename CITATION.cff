@@ -47,4 +47,5 @@ references:
         given-names: Christian
     year: 2026
     version: "1.0-rc2"
+    doi: "10.5281/zenodo.25611983"
     url: "https://github.com/caivra-tech/CEOS-Research-Papers/tree/02e53c42227d56b7290a5d00a3fcd8db3bf483c1/papers/ARG-RP-001"

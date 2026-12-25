@@ -24,9 +24,9 @@ All three papers are distinct works by Christian Serrano, Caivra Tech LLC. None 
 
 | Paper | Research ID and title | Version | Date | Archival status |
 |---|---|---|---|---|
-| 001 | [CEOS-RP-001 — CEOS Infrastructure as a Governed Transactional Assurance Substrate for Autonomous Software Engineering](papers/CEOS-RP-001/README.md) | v1.0 | 2026-09-26 | PDF and source here; [Zenodo DOI](https://doi.org/10.5281/zenodo.22991325) |
-| 002 | [CC-RP-001 — Authority-Bound Execution for Agentic Systems: A Formal Architecture for Provenance-Validated Admission, Revocation Fencing, and Recoverable Effects](papers/CC-RP-001/README.md) | v0.5 | 2026-10-30 | Metadata here; [Zenodo DOI](https://doi.org/10.5281/zenodo.23823408); local manuscript archival deferred |
-| 003 | [ARG-RP-001 — AI Relationship Governance: Governing Collective Autonomy in Multi-Agent and Swarm Systems](papers/ARG-RP-001/README.md) | v1.0-rc2 | 2026-12-24 | PDF and Markdown here; Zenodo deposit and DOI pending |
+| 001 | [CEOS-RP-001 — CEOS Infrastructure as a Governed Transactional Assurance Substrate for Autonomous Software Engineering](papers/CEOS-RP-001/README.md) | v1.0 | 2026-09-26 | [PDF](papers/CEOS-RP-001/CEOS_Infrastructure_Scientific_Research_Paper_2026.pdf) and [DOCX](papers/CEOS-RP-001/CEOS_Infrastructure_Scientific_Research_Paper_2026.docx); [Zenodo DOI](https://doi.org/10.5281/zenodo.22991325) |
+| 002 | [CC-RP-001 — Authority-Bound Execution for Agentic Systems: A Formal Architecture for Provenance-Validated Admission, Revocation Fencing, and Recoverable Effects](papers/CC-RP-001/README.md) | v0.5 | 2026-10-30 | [PDF](papers/CC-RP-001/CC-RP-001_ABE_v0.5_EXACT_FROZEN_SHA256_28d0.pdf); [Zenodo DOI](https://doi.org/10.5281/zenodo.23823408) |
+| 003 | [ARG-RP-001 — AI Relationship Governance: Governing Collective Autonomy in Multi-Agent and Swarm Systems](papers/ARG-RP-001/README.md) | v1.0-rc2 | 2026-12-24 | [PDF](papers/ARG-RP-001/ARG-Preprint-003-v1.0-rc2.pdf) and [Markdown](papers/ARG-RP-001/ARG-Preprint-003-v1.0-rc2.md); [Zenodo DOI](https://doi.org/10.5281/zenodo.25611983) |
 
 ### Paper 001 — CEOS Infrastructure
 
@@ -53,17 +53,17 @@ This distinction is mandatory because **implemented capability is not deployment
 
 ## Repository structure
 
-The corpus contains repository-level citation, governance, research-integrity, security, contribution, and rights documents plus a dedicated directory for each numbered paper, including metadata-only records where manuscript archival is pending. Future experiments, benchmark corpora, formal specifications, and supplementary artifacts may be added as the research program matures.
+The corpus contains repository-level citation, governance, research-integrity, security, contribution, and rights documents plus a dedicated directory for each numbered paper, with a PDF for every paper and editable sources where available. Future experiments, benchmark corpora, formal specifications, and supplementary artifacts may be added as the research program matures.
 
 ## Citation
 
-Repository-level citation metadata is provided in **CITATION.cff**. Each paper carries publication-specific metadata. Use the exact-version DOI for papers 001 and 002. For paper 003, cite its identifier, version and immutable Git commit until a DOI is assigned.
+Repository-level citation metadata is provided in **CITATION.cff**. Each paper carries publication-specific metadata. Use the exact-version DOI for each of the three papers. For repository-specific artifacts, also cite the immutable Git commit.
 
 ## Research integrity
 
 The repository follows a falsification-first policy: distinguish observation from inference; distinguish implemented from planned behavior; state assumptions and limitations; preserve negative and contradictory evidence; avoid treating architecture as empirical proof; prefer tests capable of falsifying claims; bind reproducibility statements to exact versions; and correct published errors transparently.
 
-See **RESEARCH_INTEGRITY.md**.
+See [Research integrity](RESEARCH_INTEGRITY.md), [Governance](GOVERNANCE.md), [Contributing](CONTRIBUTING.md), [Security](SECURITY.md) and [Publication history](RELEASES.md).
 
 ## Relationship to CEOS implementation
 
@@ -77,7 +77,7 @@ Versions should remain historically recoverable. Material corrections should be 
 
 ## License and rights
 
-No open-source software license is currently granted for the research corpus. See **LICENSE-STATUS.md**. Any future software, datasets, or benchmark assets may receive separate licenses explicitly appropriate to those artifacts.
+No open-source software license is currently granted for the research corpus. See [Rights and license status](LICENSE-STATUS.md). The published PDFs for papers 002 and 003 are licensed CC BY 4.0; this does not grant a blanket license to other repository artifacts. Any future software, datasets, or benchmark assets may receive separate licenses explicitly appropriate to those artifacts.
 
 ## Maintainer
 
